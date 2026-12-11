@@ -117,7 +117,9 @@ section[id]{scroll-margin-top:44px}
 .cell .top,.cell .bot{display:flex;justify-content:space-between;gap:6px}
 .cell .img{aspect-ratio:1;overflow:hidden;background:var(--ink)}
 .cell img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.35) brightness(1.05);mix-blend-mode:screen;opacity:.92;transition:filter .25s,opacity .25s}
-.cell:hover img{filter:none;opacity:1;mix-blend-mode:normal}
+.cell:hover img,.cell.on img{filter:none;opacity:1;mix-blend-mode:normal}
+.cell{cursor:pointer}
+.cell.on{background:#f6f5f0}
 .cell h3{font-family:var(--f-disp);font-weight:800;font-size:17px;letter-spacing:-.04em;line-height:1;overflow-wrap:anywhere}
 .cell .top .dot{font-size:12px}
 .cell .new{position:absolute;right:-10px;top:-10px;width:54px;height:54px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-weight:700;font-size:10px;transform:rotate(14deg);z-index:2;mix-blend-mode:multiply}
@@ -425,14 +427,20 @@ function moreBtn(id, key, total){
 function renderFilters(){ document.getElementById("filters").innerHTML = FILTERS.map(([k,l]) => `<button type="button" data-k="${k}" aria-pressed="${k===active}">[${k===active?"●":" "}] ${l}</button>`).join(""); }
 function renderGrid(){
   const list = RELEASES.filter(r => active==="all" || r.roles.includes(active)), shown = opened.rel ? list : list.slice(0, LIMIT.rel);
-  document.getElementById("grid").innerHTML = shown.map(r => {
+  document.getElementById("grid").innerHTML = shown.map((r, idx) => {
     const body = `${r.isNew?`<span class="new">NEW!</span>`:""}<div class="top up"><span class="dot">No.${r.no}</span><span class="grey">${/OST/.test(r.title+r.artist)?"OST":"SINGLE"}</span></div>
       <div class="img">${r.cover?`<img src="${esc(r.cover)}" alt="${esc(r.title)} — ${esc(r.artist)}" loading="lazy">`:""}</div>
       <h3 class="kr">${esc(r.title)}</h3><div class="kr">${esc(r.artist)}</div><div class="bot up grey"><span>${r.roles.map(k=>`[${ROLE[k]}]`).join("")}</span><span>©</span></div>`;
-    return r.link ? `<a class="cell" href="${esc(r.link)}" target="_blank" rel="noopener">${body}</a>` : `<article class="cell">${body}</article>`;
+    const on = idx === 0 ? " on" : "";
+    return r.link ? `<a class="cell${on}" href="${esc(r.link)}" target="_blank" rel="noopener">${body}</a>` : `<article class="cell${on}" tabindex="0">${body}</article>`;
   }).join("");
   moreBtn("more-rel", "rel", list.length);
 }
+document.getElementById("grid").addEventListener("click", e => {
+  const c = e.target.closest(".cell"); if (!c) return;
+  document.querySelectorAll("#grid .cell.on").forEach(x => x.classList.remove("on")); c.classList.add("on");
+});
+document.getElementById("grid").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("cell")) { e.preventDefault(); e.target.click(); } });
 document.getElementById("filters").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; active = b.dataset.k; opened.rel = false; renderFilters(); renderGrid(); });
 
 /* ===== STAGE: poster carousel ===== */
