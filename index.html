@@ -9,236 +9,251 @@
 <meta property="og:url" content="https://judavi.kr/">
 <meta property="og:title" content="JUDAVI (주다비) — Composer · Arranger · Producer">
 <meta property="og:description" content="K-pop releases, idol stage arrangements and film scoring. 작사 · 작곡 · 편곡 · 스코어링">
-<meta property="og:image" content="https://judavi.kr/stage/nssign-two-rooms-hd.webp">
+<meta property="og:image" content="https://judavi.kr/stage/nssign-two-rooms.webp">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Judavi","alternateName":["주다비","JUDAVI"],"jobTitle":"Composer, Arranger, Producer","url":"https://judavi.kr/","sameAs":["https://www.instagram.com/4824wavy/"],"address":{"@type":"PostalAddress","addressLocality":"Seoul","addressCountry":"KR"}}
 </script>
 <title>JUDAVI (주다비) — Composer · Arranger · Producer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
-<link rel="preload" href="fonts/archivo.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap">
 <style>
-/* Layout: high-end label — condensed flush-left masthead, square-button reel bar, full-bleed release band, edge-to-edge crate grid, tracklist stage rows that invert on hover */
+/* Layout: Berlin print ephemera — micro-type rails and crop marks, live ASCII hero (rotating record + wordmark), pink stamp, ASCII waveform reel, duotone credit grid, riso-blue film sheet, oval stamp contact */
 @font-face{font-family:"Archivo";src:url("fonts/archivo.woff") format("woff");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 @font-face{font-family:"Geist Mono";src:url("fonts/geist-mono.woff") format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Syne";src:url("fonts/syne.woff") format("woff");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Anybody";src:url("fonts/anybody.woff") format("woff");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:"Doto";src:url("fonts/doto.woff") format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("fonts/instrument-serif-italic.woff") format("woff");font-style:italic;font-display:swap}
 :root{
-  --black:#0a0a0a;
-  --white:#f2f2f0;
-  --mid:#86867f;
-  --line:#2a2a28;
-  --deep:#151514;
-  --f-sans:"Archivo","Noto Sans KR","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --paper:#ebeae4;
+  --ink:#0e0e0d;
+  --grey:#8a8983;
+  --pink:#f0577a;
+  --blue:#5f93e6;
+  --rule:#0e0e0d;
   --f-mono:"Geist Mono","Noto Sans KR",ui-monospace,Menlo,monospace;
-  --gut:24px;
-  color-scheme:dark;
+  --f-wide:"Archivo","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+  --f-serif:"Instrument Serif",Georgia,serif;
+  --f-disp:"Syne","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+  --f-cond:"Anybody","Noto Sans KR",Arial Narrow,sans-serif;
+  --f-dot:"Doto",ui-monospace,monospace;
+  --g:clamp(12px,2vw,24px);
 }
 *{box-sizing:border-box;margin:0}
-html{background:var(--black);-webkit-text-size-adjust:100%}
-body{background:var(--black);color:var(--white);font-family:var(--f-sans);font-size:14px;line-height:1.45;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{background:var(--paper);-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-mono);font-size:11px;line-height:1.35;letter-spacing:.01em;-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative}
 a{color:inherit;text-decoration:none}
 img{max-width:100%}
-button{font:inherit;color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 [hidden]{display:none!important}
-:focus-visible{outline:2px solid var(--white);outline-offset:3px}
-.pad{padding-inline:var(--gut)}
-.mono{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.01em}
-.up{text-transform:uppercase;letter-spacing:.1em;font-size:11px;font-weight:500}
-.mid{color:var(--mid)}
-.cond{font-weight:700;font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em;word-spacing:.12em;word-break:keep-all}
+::selection{background:var(--pink);color:var(--ink)}
+:focus-visible{outline:1px dashed var(--ink);outline-offset:3px}
+.up{text-transform:uppercase}
+.grey{color:var(--grey)}
 .kr{word-break:keep-all}
+.wide{font-family:var(--f-disp);font-weight:800;letter-spacing:-.055em;line-height:.84}
+.cond{font-family:var(--f-cond);font-weight:320;font-stretch:50%;letter-spacing:-.01em;line-height:.85}
+.dot{font-family:var(--f-dot);font-weight:800;letter-spacing:.02em}
+.smudge{filter:url(#ink)}
+/* paper grain */
+body:after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:50;opacity:.22;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.crop{position:relative}
+.crop:before,.crop:after{content:"";position:absolute;width:18px;height:18px;border:0 solid var(--ink);pointer-events:none}
+.crop:before{left:-1px;top:-1px;border-left-width:1px;border-top-width:1px}
+.crop:after{right:-1px;bottom:-1px;border-right-width:1px;border-bottom-width:1px}
 
-/* header */
-header{position:sticky;top:0;z-index:10;background:var(--black);display:flex;justify-content:space-between;align-items:center;padding-block:16px;border-bottom:1px solid var(--line)}
-header .brand{font-weight:700;font-stretch:62%;font-size:22px;letter-spacing:.02em}
-header nav{display:flex;gap:34px}
-header nav a{color:var(--mid);transition:color .2s}
-header nav a:hover,header nav a:focus-visible{color:var(--white)}
+/* top rail */
+.rail{display:grid;grid-template-columns:auto 1fr auto auto auto auto;gap:18px;align-items:center;padding:10px var(--g);border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:30;background:var(--paper)}
+.rail .logo{font-family:var(--f-disp);font-weight:800;font-size:16px;letter-spacing:-.04em}
+.rail nav{display:flex;gap:14px}
+.rail nav a:hover{background:var(--ink);color:var(--paper)}
+.blink{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
 
-/* masthead */
-.mast{padding-top:22px;overflow:hidden}
-.mast h1{font-size:42.2vw;line-height:.8;margin-left:-.035em;letter-spacing:-.035em;white-space:nowrap}
-.mast .row{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:var(--gut);padding-block:22px 24px;border-bottom:1px solid var(--line)}
-.mast .row p{max-width:36ch}
-.mast .row .r{text-align:right}
+/* hero */
+.hero{position:relative;padding:14px var(--g) 0;overflow:hidden}
+.hero .meta{display:flex;justify-content:space-between;gap:16px;padding-bottom:8px}
+#ascii{font-family:var(--f-mono);font-weight:500;font-size:10px;line-height:1;letter-spacing:0;white-space:pre;overflow:hidden;color:var(--ink);user-select:none;min-height:560px;margin-inline:calc(-1*var(--g));padding-inline:var(--g)}
+.hero .stamp{position:absolute;right:3%;top:44%;width:min(34vw,430px);aspect-ratio:1;pointer-events:none;mix-blend-mode:multiply;opacity:.9;transform:rotate(-12deg)}
+.hero .stamp text{font-family:var(--f-mono);font-size:6.4px;font-weight:700;letter-spacing:.32em;fill:var(--pink)}
+.hero .over{position:absolute;left:var(--g);top:52px;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+.hero .over .t1{font-size:clamp(28px,4.4vw,64px);font-family:var(--f-disp);font-weight:400;letter-spacing:-.05em;line-height:.95}
+.hero .over .t1 b{font-weight:800}
+.hero .over .t1 i{font-family:var(--f-cond);font-style:normal;font-weight:200;font-stretch:50%;letter-spacing:0}
+.hero .corners{display:flex;justify-content:space-between;padding-block:8px 10px;border-bottom:1px solid var(--rule)}
+.barcode{height:22px;display:block}
 
-/* demo reel */
-.reel{display:grid;grid-template-columns:64px 260px minmax(0,1fr) 110px;gap:var(--gut);align-items:center;padding-block:18px;border-bottom:1px solid var(--line)}
-.reel-play{width:64px;height:64px;background:var(--white);color:var(--black);border:0;display:grid;place-items:center;cursor:pointer;transition:transform .15s ease}
-.reel-play:hover{transform:scale(1.04)}
-.reel-play:active{transform:scale(.96)}
-.reel-play svg{width:22px;height:22px;fill:currentColor}
-.reel-play .i-pause{display:none}
-.reel.playing .reel-play .i-play{display:none}
-.reel.playing .reel-play .i-pause{display:block}
-.reel-meta b{display:block;font-weight:700;font-stretch:62%;font-size:26px;line-height:1;text-transform:uppercase;margin-bottom:4px}
-.reel-wave{width:100%;height:56px;display:block;cursor:pointer}
-.reel.empty .reel-wave{cursor:default}
-.reel-time{text-align:right;font-variant-numeric:tabular-nums}
+/* reel */
+.reel{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px var(--g);border-bottom:1px solid var(--rule)}
+.reel-play{font-family:var(--f-disp);font-weight:800;font-size:20px;letter-spacing:-.03em;padding:10px 14px 8px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);white-space:nowrap}
+.reel-play:hover{background:var(--pink);color:var(--ink);border-color:var(--pink)}
+#wave{font-size:13px;line-height:1;white-space:pre;overflow:hidden;cursor:pointer;letter-spacing:0;color:#bdbcb5}
+#wave b{color:var(--ink);font-weight:500}
+.reel .info{display:flex;flex-direction:column;gap:3px;text-align:right;white-space:nowrap}
 
-/* release band */
-.band{position:relative;height:min(72vh,680px);min-height:420px;overflow:hidden;border-bottom:1px solid var(--line);display:block}
-.band img{width:100%;height:100%;object-fit:cover;object-position:50% 52%;display:block}
-.band .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0) 40%,rgba(10,10,10,.9) 100%)}
-.band .cap{position:absolute;left:var(--gut);right:var(--gut);bottom:26px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--gut);align-items:end}
-.band h2{font-size:clamp(44px,6vw,88px);line-height:.86}
-.band h2 .keep{text-transform:none}
-.band .go{text-align:right}
-.pill{display:inline-block;background:var(--white);color:var(--black);font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;padding:3px 7px;margin-bottom:14px;line-height:1.4}
+/* section head */
+section[id]{scroll-margin-top:44px}
+.sh{display:grid;grid-template-columns:minmax(0,auto) minmax(150px,1fr) auto;gap:16px;align-items:end;padding:56px var(--g) 12px;border-bottom:1px solid var(--rule)}
+.sh h2{font-size:clamp(46px,7.4vw,132px);display:flex;flex-wrap:wrap;align-items:flex-start;gap:0 .08em;min-width:0}
+.sh h2 .cond{font-size:.5em;line-height:.9;color:var(--ink)}
+.sh .mid{align-self:start;padding-top:8px}
+.sh .r{text-align:right;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.filters{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:flex-end}
+.filters button{text-transform:uppercase}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 
-/* section heads */
-section[id]{scroll-margin-top:64px}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:var(--gut);padding-block:80px 20px}
-.sec-head h2{font-size:clamp(64px,8.8vw,128px);line-height:.82}
-.sec-head h2 sup{font-family:var(--f-mono);font-weight:400;font-stretch:100%;font-size:13px;color:var(--mid);vertical-align:top;margin-left:8px;letter-spacing:0}
-.tabs{display:flex;flex-wrap:wrap;gap:6px 22px}
-.tabs button{background:none;border:0;padding:0 0 3px;cursor:pointer;color:var(--mid);text-transform:uppercase;letter-spacing:.1em;font-size:11px;font-weight:500;border-bottom:1px solid transparent}
-.tabs button[aria-pressed="true"]{color:var(--white);border-bottom-color:var(--white)}
-.tabs button:hover{color:var(--white)}
+/* credit grid */
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-left:1px solid var(--rule)}
+.cell{border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:8px;display:flex;flex-direction:column;gap:7px;min-width:0;position:relative}
+.cell .top,.cell .bot{display:flex;justify-content:space-between;gap:6px}
+.cell .img{aspect-ratio:1;overflow:hidden;background:var(--ink)}
+.cell img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.35) brightness(1.05);mix-blend-mode:screen;opacity:.92;transition:filter .25s,opacity .25s}
+.cell:hover img{filter:none;opacity:1;mix-blend-mode:normal}
+.cell h3{font-family:var(--f-disp);font-weight:800;font-size:17px;letter-spacing:-.04em;line-height:1;overflow-wrap:anywhere}
+.cell .top .dot{font-size:12px}
+.cell .new{position:absolute;right:-10px;top:-10px;width:54px;height:54px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-weight:700;font-size:10px;transform:rotate(14deg);z-index:2;mix-blend-mode:multiply}
+.more{display:flex;justify-content:space-between;width:100%;padding:12px var(--g);border-bottom:1px solid var(--rule);text-transform:uppercase}
+.more:hover{background:var(--ink);color:var(--paper)}
 
-/* release crate */
-.crate{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line)}
-.crate .it{background:var(--black);display:flex;flex-direction:column;min-width:0}
-.crate .img{aspect-ratio:1;overflow:hidden;position:relative;background:var(--deep)}
-.crate img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
-.crate .it:hover img{transform:scale(1.035)}
-.crate .img .pill{position:absolute;left:10px;top:10px;margin:0}
-.crate .txt{padding:10px 12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
-.crate .txt b{font-weight:700;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.crate .txt .ar{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.crate .txt .mono{margin-top:4px;text-transform:uppercase}
-.more{display:flex;justify-content:space-between;align-items:center;width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding-block:18px;cursor:pointer;text-align:left}
-.more:hover .lab{text-decoration:underline;text-underline-offset:4px}
+/* stage poster carousel */
+.stage-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px var(--g);border-bottom:1px solid var(--rule)}
+.stage-nav .arr{display:flex;gap:8px}
+.stage-nav .arr button{font-family:var(--f-disp);font-weight:800;font-size:22px;border:1.5px solid var(--ink);width:52px;height:40px;display:grid;place-items:center}
+.stage-nav .arr button:hover{background:var(--ink);color:var(--paper)}
+.stage-nav .prog{flex:1;height:2px;background:#cfcec7;position:relative;max-width:420px}
+.stage-nav .prog i{position:absolute;left:0;top:0;bottom:0;background:var(--ink);width:10%}
+.stage-nav .cnt{font-size:18px}
+.posters{display:flex;gap:var(--g);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);padding:22px var(--g) 26px;cursor:grab;scrollbar-width:none;overscroll-behavior-x:contain}
+.posters::-webkit-scrollbar{display:none}
+.posters.drag{cursor:grabbing;scroll-snap-type:none}
+.pc{flex:0 0 clamp(300px,34vw,560px);scroll-snap-align:start;display:flex;flex-direction:column;gap:12px;user-select:none}
+.pc .img{aspect-ratio:4/5;overflow:hidden;background:var(--ink);position:relative}
+.pc img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;transition:transform .6s ease}
+.pc:hover img{transform:scale(1.025)}
+.pc .img .new{position:absolute;left:14px;top:14px;width:70px;height:70px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-family:var(--f-disp);font-weight:800;font-size:14px;transform:rotate(-12deg)}
+.pc .row{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--rule);padding-top:8px}
+.pc .row .dot{font-size:15px}
+.pc h3{font-family:var(--f-disp);font-weight:800;font-size:clamp(24px,2.3vw,34px);letter-spacing:-.05em;line-height:.95}
+.pc h3 .cond{display:block;font-size:1.3em;margin-top:6px;letter-spacing:0}
+.pc p{color:var(--grey)}
 
-/* stage tracklist */
-.tracks{border-top:1px solid var(--line)}
-.tr{display:grid;grid-template-columns:90px 92px minmax(0,1fr) 240px 40px;gap:var(--gut);align-items:center;padding:14px var(--gut);border-bottom:1px solid var(--line);transition:background .2s,color .2s}
-.tr .th{width:92px;aspect-ratio:4/5;overflow:hidden;background:var(--deep)}
-.tr .th img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.05);transition:filter .3s}
-.tr .ti{font-size:clamp(28px,2.9vw,42px);line-height:.92;min-width:0}
-.tr .ti small{display:block;font-weight:400;font-stretch:100%;text-transform:none;font-size:13px;letter-spacing:0;color:var(--mid);margin-top:8px;line-height:1.4}
-.tr .ar{text-align:right;font-size:22px}
-.tr:hover{background:var(--white);color:var(--black)}
-.tr:hover .mid,.tr:hover .ti small{color:#55554f}
-.tr:hover .th img{filter:none}
-.tr .pill{margin:0 0 8px;font-size:10px}
-.tr:hover .pill{background:var(--black);color:var(--white)}
-
-/* film */
-.film{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line)}
-.film .f{background:var(--black);padding:22px var(--gut) 30px;display:flex;flex-direction:column;gap:10px;min-height:200px;min-width:0}
-.film .f h3{font-size:clamp(34px,3.2vw,46px);line-height:.92}
-.film .f p{color:var(--mid);max-width:34ch}
-.film .f .pill{align-self:flex-start;margin:0}
+/* film sheet */
+.film{background:var(--blue);margin-top:56px;padding:22px var(--g) 30px;position:relative;overflow:hidden}
+.film .corners{display:flex;justify-content:space-between;align-items:flex-start}
+.film .corners .big{font-family:var(--f-cond);font-weight:500;font-stretch:50%;font-size:clamp(56px,7vw,110px);letter-spacing:-.05em;line-height:.9}
+.film h2{font-family:var(--f-serif);font-style:italic;font-weight:400;font-size:clamp(110px,20vw,320px);line-height:.8;letter-spacing:-.03em;margin:10px 0 0 -.03em;filter:url(#ink)}
+.film h2 span{font-family:var(--f-disp);font-style:normal;font-weight:800;font-size:.42em;letter-spacing:-.06em;vertical-align:.35em;margin-left:.1em}
+.film ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;margin-top:22px;border-top:1px solid var(--ink)}
+.film li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 10px;padding:10px 0;border-bottom:1px solid var(--ink)}
+.film li b{font-family:var(--f-disp);font-weight:800;font-size:19px;letter-spacing:-.04em}
+.film li .d{grid-column:2;font-size:10.5px}
+.film .pill{display:inline-block;border:1px solid var(--ink);border-radius:20px;padding:1px 8px;margin-left:6px;font-family:var(--f-mono);font-size:9.5px;font-weight:600;vertical-align:3px}
 
 /* contact */
-.contact{padding-block:110px 30px;display:grid;grid-template-columns:3fr 1fr;gap:var(--gut);align-items:end;border-bottom:1px solid var(--line)}
-.contact h2{font-size:12vw;line-height:.8;letter-spacing:-.03em}
-.contact h2 a:hover{color:var(--mid)}
-.contact .links{display:flex;flex-direction:column;gap:10px;align-items:flex-end;text-align:right}
-.contact .links a{border-bottom:1px solid var(--white);padding-bottom:2px}
-footer{display:flex;justify-content:space-between;gap:16px;padding-block:16px 26px}
+.contact{padding:70px var(--g) 30px;display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:center}
+.oval{border:3px solid var(--ink);border-radius:50%;padding:28px 56px 22px;text-align:center;filter:url(#ink)}
+.oval .w{font-size:clamp(50px,9vw,130px);letter-spacing:-.07em}
+.oval .s{margin-top:6px;letter-spacing:.3em}
+.contact .l,.contact .r{display:flex;flex-direction:column;gap:6px}
+.contact .r{align-items:flex-end;text-align:right}
+.contact a.ig{font-family:var(--f-disp);font-weight:800;font-size:20px;letter-spacing:-.04em;border-bottom:2px solid var(--ink)}
+.contact a.ig:hover{background:var(--pink)}
+footer{display:flex;justify-content:space-between;gap:12px;padding:10px var(--g) 18px;border-top:1px solid var(--rule)}
 
 @media (max-width:900px){
-  .reel{grid-template-columns:64px minmax(0,1fr) 100px}
-  .reel-wave{grid-column:1/4;grid-row:2}
-  .crate{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .tr{grid-template-columns:80px minmax(0,1fr) 160px}
-  .tr .yr,.tr .ar{display:none}
-  .tr .th{width:80px}
-  .film{grid-template-columns:1fr 1fr}
-  .band .cap{grid-template-columns:1fr 1fr}
-  .band .cap .go{display:none}
-  .mast .row{grid-template-columns:1fr 1fr}
-  .mast .row .r{text-align:left}
+  .rail{grid-template-columns:auto 1fr auto}
+  .rail .hide-t{display:none}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .film ol{grid-template-columns:1fr 1fr}
+  .contact{grid-template-columns:1fr}
+  .contact .r{align-items:flex-start;text-align:left}
+  .oval{justify-self:center}
 }
-@media (max-width:640px){
-  :root{--gut:16px}
-  header nav{gap:16px}
-  header nav a:nth-child(n+3){display:none}
-  .mast h1{font-size:41.4vw}
-  .mast .row{grid-template-columns:1fr;row-gap:10px;padding-block:18px 20px}
-  .mast .row .r{text-align:left}
-  .reel{grid-template-columns:56px minmax(0,1fr);row-gap:12px}
-  .reel-play{width:56px;height:56px}
-  .reel-wave{grid-column:1/3}
-  .reel-time{grid-column:1/3;grid-row:3;text-align:left}
-  .band{height:520px}
-  .band .shade{background:linear-gradient(180deg,rgba(10,10,10,0) 25%,rgba(10,10,10,.96) 72%)}
-  .band .cap{grid-template-columns:1fr;gap:10px}
-  .sec-head{flex-direction:column;align-items:flex-start;gap:14px;padding-block:60px 16px}
-  .crate{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .tr{grid-template-columns:64px minmax(0,1fr);gap:14px}
-  .tr .th{width:64px}
-  .tr .cr{grid-column:2}
-  .film{grid-template-columns:1fr}
-  .film .f{min-height:0;padding-block:18px 22px}
-  .contact{grid-template-columns:1fr;padding-block:72px 24px}
-  .contact h2{font-size:19vw}
-  .contact .links{align-items:flex-start;text-align:left}
+@media (max-width:600px){
+  .rail nav a:nth-child(n+3){display:none}
+  #ascii{font-size:6px;min-height:420px}
+  .hero .meta span:nth-child(2){display:none}
+  .hero .over{top:58px}
+  .hero .over .t1{font-size:30px}
+  .hero .stamp{width:62vw;right:-8vw;top:30%}
+  .reel{grid-template-columns:auto minmax(0,1fr)}
+  .reel .info{grid-column:1/3;text-align:left;flex-direction:row;gap:12px}
+  #wave{grid-column:1/3;grid-row:2}
+  .sh{grid-template-columns:1fr}
+  .sh h2{font-size:13vw}
+  .sh .r{align-items:flex-start;text-align:left}
+  .filters{justify-content:flex-start}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pc{flex-basis:80vw}
+  .stage-nav .prog{display:none}
+  .film ol{grid-template-columns:1fr}
+  .oval{padding:20px 30px 16px}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:reduce){.blink{animation:none}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="ink"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter>
+  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035 .6" numOctaves="3" seed="8"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter>
+</svg>
 
-<header class="pad">
-  <a class="brand" href="#top">JUDAVI</a>
-  <nav class="up" aria-label="Sections"><a href="#releases">Releases</a><a href="#stage">Stage</a><a href="#film">Film</a><a href="#contact">Contact</a></nav>
-</header>
-
-<section class="mast pad" id="top">
-  <h1 class="cond" aria-label="JUDAVI">Judavi</h1>
-  <div class="row">
-    <span class="up">Composer / Arranger / Producer</span>
-    <span class="mono mid">Seoul — Since 2020</span>
-    <p>K-pop releases, idol stage arrangements and film scores. Written, composed and arranged in-house.</p>
-    <span class="mono mid r kr">작사 · 작곡 · 편곡 · 스코어링 · 보컬 디렉팅</span>
-  </div>
-</section>
-
-<div class="reel pad" id="reel">
-  <button type="button" class="reel-play" id="reel-play" aria-label="Play demo reel">
-    <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
-    <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4.5" width="4.2" height="15"/><rect x="13.8" y="4.5" width="4.2" height="15"/></svg>
-  </button>
-  <div class="reel-meta"><b id="reel-title"></b><span class="mono mid" id="reel-sub"></span></div>
-  <canvas class="reel-wave" id="reel-wave" role="slider" tabindex="0" aria-label="Demo reel position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></canvas>
-  <span class="reel-time mono" id="reel-time">0:00</span>
-  <audio id="reel-audio" preload="metadata"></audio>
+<div class="rail">
+  <a class="logo" href="#top">JUDAVI®</a>
+  <span class="grey up hide-t">Composer / Arranger / Producer — Seoul 37.56°N 126.97°E</span>
+  <span class="up hide-t">Est. 2020</span>
+  <span class="up hide-t" id="prod"></span>
+  <nav class="up" aria-label="Sections"><a href="#stage">[Stage]</a><a href="#releases">[Rel]</a><a href="#film">[Film]</a><a href="#contact">[Contact]</a></nav>
+  <span class="up"><span class="blink">●</span> Live</span>
 </div>
 
-<div id="band-slot"></div>
-
-<section id="releases">
-  <div class="sec-head pad"><h2 class="cond">Releases<sup id="rel-count"></sup></h2>
-    <div class="tabs" id="filters" role="group" aria-label="Filter by role"></div>
-  </div>
-  <div class="crate" id="crate"></div>
-  <button type="button" class="more pad up" id="more-rel" aria-controls="crate"></button>
+<section class="hero" id="top" aria-label="Judavi">
+  <div class="meta up"><span>(Work in progress) → © <span id="yr1"></span></span><span class="grey">Experimental work — music for idols, stages &amp; moving pictures</span><span>Rev. <span id="rev"></span></span></div>
+  <pre id="ascii" aria-hidden="true"></pre>
+  <svg class="stamp" viewBox="0 0 200 200" aria-hidden="true">
+    <defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+    <g filter="url(#rough)"><circle cx="100" cy="100" r="88" fill="none" style="stroke:var(--pink)" stroke-width="7" stroke-dasharray="180 6 60 4 220 8"/><circle cx="100" cy="100" r="64" fill="none" style="stroke:var(--pink)" stroke-width="2"/></g>
+    <text><textPath href="#circ">JUDAVI ✳ DEMO REEL ✳ SEOUL ✳ PROD 2026 ✳ NOT FOR SALE ✳</textPath></text>
+  </svg>
+  <div class="over"><div class="t1 smudge"><b>Songs,</b> <i>STAGES</i><br><b>&amp; scores</b> <i>FOR K-POP</i></div><div class="kr">작사 · 작곡 · 편곡 · 스코어링 · 보컬 디렉팅</div></div>
+  <div class="corners up"><span>⌐ CE ©</span><svg class="barcode" id="bc1" viewBox="0 0 180 22" preserveAspectRatio="none" aria-hidden="true"></svg><span>¬ Index 001—<span id="idx-total"></span></span></div>
 </section>
+
+<div class="reel" id="reel">
+  <button type="button" class="reel-play" id="reel-play" aria-label="Play demo reel">▶ PLAY</button>
+  <div id="wave" role="slider" tabindex="0" aria-label="Demo reel position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+  <div class="info up"><span>Demo reel — Inst.</span><span class="grey" id="reel-meta"></span><span id="reel-time">00:00 / --:--</span></div>
+  <audio id="reel-audio" preload="metadata" crossorigin="anonymous"></audio>
+</div>
 
 <section id="stage">
-  <div class="sec-head pad"><h2 class="cond">Stage<sup id="stage-count"></sup></h2><span class="mono mid">Arrangement for live — 2019 / 2026</span></div>
-  <div class="tracks" id="tracks"></div>
-  <button type="button" class="more pad up" id="more-stage" aria-controls="tracks"></button>
+  <div class="sh"><h2 class="wide smudge">Stage<span class="cond" id="stage-big"></span></h2><span class="mid up grey">(02) Arrangement for live<br>Seoul / Tokyo / Osaka</span><div class="r up"><span class="grey">Drag / swipe ——→</span><span>2019 ——→ 2026</span></div></div>
+  <div class="stage-nav"><span class="dot cnt" id="st-cnt">01 / 09</span><div class="prog"><i id="st-bar"></i></div><div class="arr"><button type="button" id="st-prev" aria-label="Previous poster">←</button><button type="button" id="st-next" aria-label="Next poster">→</button></div></div>
+  <div class="posters" id="posters" tabindex="0" aria-label="Stage posters"></div>
 </section>
 
-<section id="film">
-  <div class="sec-head pad"><h2 class="cond">Film<sup id="film-count"></sup></h2><span class="mono mid">Score / OST</span></div>
-  <div class="film" id="film-grid"></div>
+<section id="releases">
+  <div class="sh"><h2 class="wide smudge">Releases<span class="cond" id="rel-big"></span></h2><span class="mid up grey">(03) Credits<br>/ Composed · Arranged<br>/ Lyrics · Vocal dir.</span>
+    <div class="r up"><div class="filters" id="filters" role="group" aria-label="Filter by role"></div></div></div>
+  <div class="grid" id="grid"></div>
+  <button type="button" class="more" id="more-rel"></button>
 </section>
 
-<section class="contact pad" id="contact">
-  <h2 class="cond"><a href="https://www.instagram.com/4824wavy/" target="_blank" rel="noopener">Work with<br>Judavi →</a></h2>
-  <div class="links up">
-    <a href="https://www.instagram.com/4824wavy/" target="_blank" rel="noopener">Instagram @4824wavy</a>
-    <a href="https://judavi.kr/">judavi.kr</a>
-    <span class="mid">Publishing · Song camps · Stage · Score</span>
-  </div>
+
+
+<section class="film" id="film">
+  <div class="corners up"><div><div class="big">2019—<br>2026</div><div style="margin-top:6px">Absolutely no<br>silence reserved</div></div><div style="text-align:right">⌐ Score<br>/ OST<br>Not a real<br>soundtrack™ ¬</div></div>
+  <h2>Film <span>&amp; OST</span></h2>
+  <ol id="film-list"></ol>
 </section>
-<footer class="pad mono mid"><span>© Judavi <span id="year"></span></span><span id="updated"></span><span>Seoul, KR</span></footer>
+
+<section class="contact" id="contact">
+  <div class="l up"><span>(05) Enquiries</span><span class="grey">Publishing<br>Song camps<br>Stage arrangement<br>Score / OST</span></div>
+  <div class="oval"><div class="wide w">judavi.</div><div class="s up">Seoul — <span id="yr2"></span></div></div>
+  <div class="r up"><a class="ig" href="https://www.instagram.com/4824wavy/" target="_blank" rel="noopener">@4824wavy ↗</a><a href="https://judavi.kr/">judavi.kr</a><svg class="barcode" id="bc2" viewBox="0 0 180 22" preserveAspectRatio="none" style="width:180px" aria-hidden="true"></svg><span id="prod2"></span></div>
+</section>
+<footer class="up"><span>© <span id="yr3"></span> Judavi — all rights reserved</span><span class="grey" id="updated"></span><span>Unique sound for unique people</span></footer>
 
 <script>
 /* ===== DATA — edit here only ===== */
@@ -298,155 +313,187 @@ const FILM = [
 ];
 /* ===== END DATA ===== */
 
-/* ===== DEMO REEL — set src to an audio file path to go live ===== */
-const DEMO = { src: "audio/demo-reel.mp3", title: "Demo Reel", sub: "INST. — 150 BPM — D MINOR" };
+/* ===== DEMO REEL ===== */
+const DEMO = { src: "audio/demo-reel.mp3", meta: "150 BPM — D minor" };
 
-const ROLE_SHORT = {W:"Lyrics",C:"Comp.",A:"Arr.",V:"Vocal Dir.",S:"Score"};
-const FILTERS = [["all","All"],["C","Composed"],["A","Arranged"],["W","Lyrics"],["V","Vocal Dir."]];
-const LIMIT = { rel:6, stage:4 };
+const ROLE = {W:"LYR",C:"COMP",A:"ARR",V:"VOX",S:"SCORE"};
+const FILTERS = [["all","All"],["C","Composed"],["A","Arranged"],["W","Lyrics"],["V","Vocal dir."]];
+const LIMIT = { rel:12 };
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const pad2 = n => String(n).padStart(2,"0");
+const p3 = n => String(n).padStart(3,"0");
 const newFirst = a => a.filter(x=>x.isNew).concat(a.filter(x=>!x.isNew));
 RELEASES.splice(0, RELEASES.length, ...newFirst(RELEASES));
 STAGE.splice(0, STAGE.length, ...newFirst(STAGE));
 FILM.splice(0, FILM.length, ...newFirst(FILM));
+RELEASES.forEach((r,i) => r.no = p3(RELEASES.length - i));
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-document.getElementById("year").textContent = new Date().getFullYear();
+const now = new Date(), dd = `${String(now.getDate()).padStart(2,"0")}/${String(now.getMonth()+1).padStart(2,"0")}/${now.getFullYear()}`;
+["yr1","yr2","yr3"].forEach(id => document.getElementById(id).textContent = now.getFullYear());
+document.getElementById("prod").textContent = "Prod : " + dd;
+document.getElementById("prod2").textContent = "Prod : " + dd;
+document.getElementById("rev").textContent = SITE.updated.replace("-", ".");
 document.getElementById("updated").textContent = "Updated " + SITE.updated;
-document.getElementById("rel-count").textContent = `(${pad2(RELEASES.length)})`;
-document.getElementById("stage-count").textContent = `(${pad2(STAGE.length)})`;
-document.getElementById("film-count").textContent = `(${pad2(FILM.length)})`;
+document.getElementById("idx-total").textContent = p3(RELEASES.length + STAGE.length + FILM.length);
+document.getElementById("stage-big").textContent = p3(STAGE.length);
+document.getElementById("rel-big").textContent = p3(RELEASES.length);
 
-/* feature band: the stage entry that has a hero image */
-const HERO = STAGE.find(s => s.hero);
-if (HERO){
-  const [who, ...rest] = HERO.what.split(" — ");
-  const name = rest.join(" — ").replace(/^Special Session\s*/i,"").replace(/"/g,"");
-  document.getElementById("band-slot").outerHTML = `
-  <a class="band" href="#stage" aria-label="${esc(HERO.what)}">
-    <img src="${esc(HERO.hero)}" alt="${esc(HERO.what)}">
-    <div class="shade"></div>
-    <div class="cap">
-      <div>${HERO.isNew?`<span class="pill">NEW — STAGE</span>`:""}<h2 class="cond"><span class="keep">${esc(who)}</span><br>${esc(name || who)}</h2></div>
-      <span class="mono">${HERO.year ?? ""} — ${esc(HERO.tag)}<br><span class="mid">${esc(HERO.detail)}</span></span>
-      <span class="up go">${esc(HERO.tag)} →</span>
-    </div>
-  </a>`;
-}
+/* barcodes */
+function barcode(id, seed){ const s = document.getElementById(id); let x = 0, r = seed, out = "";
+  while (x < 180){ r = (r*9301+49297)%233280; const w = 1 + (r % 4); if ((r>>3)%3) out += `<rect x="${x}" width="${w}" height="22" fill="currentColor"/>`; x += w + 1 + ((r>>5)%2); }
+  s.innerHTML = out; }
+barcode("bc1", 7); barcode("bc2", 23);
 
-let active = "all";
-const expanded = { rel:false, stage:false };
-function moreBtn(id, key, total, anchor){
-  const b = document.getElementById(id);
-  b.hidden = total <= LIMIT[key];
-  b.setAttribute("aria-expanded", expanded[key]);
-  b.innerHTML = expanded[key]
-    ? `<span class="lab">Show less</span><span class="mono mid">↑</span>`
-    : `<span class="lab">Show all</span><span class="mono mid">+${total-LIMIT[key]}</span>`;
-  b.onclick = () => {
-    const closing = expanded[key]; expanded[key] = !expanded[key]; render[key]();
-    if (closing) document.getElementById(anchor).scrollIntoView({block:"start"});
-  };
+/* ===== ASCII HERO: rotating record + wordmark, rendered to characters ===== */
+const RAMP = " .,:;i1tfLCG08@";
+const pre = document.getElementById("ascii");
+const cv = document.createElement("canvas"), cx = cv.getContext("2d", { willReadFrequently:true });
+let cols = 0, rows = 0, level = 0, analyser = null, freq = null;
+function measure(){
+  const probe = document.createElement("span"); probe.textContent = "M".repeat(50); probe.style.cssText = "position:absolute;visibility:hidden;white-space:pre;font:inherit";
+  pre.appendChild(probe); const cw = probe.getBoundingClientRect().width/50, ch = parseFloat(getComputedStyle(pre).fontSize); probe.remove();
+  cols = Math.floor(pre.clientWidth / cw) ; rows = Math.max(40, Math.floor(parseFloat(getComputedStyle(pre).minHeight) / ch));
+  cv.width = cols; cv.height = rows;
 }
-function renderFilters(){
-  document.getElementById("filters").innerHTML = FILTERS.map(([k,l]) =>
-    `<button type="button" id="f-${k}" data-k="${k}" aria-pressed="${k===active}">${l}${k==="all"?" "+RELEASES.length:""}</button>`).join("");
+function frame(t){
+  const W = cols, H = rows, A = 0.5; // char aspect: each row ~2x a column
+  cx.setTransform(1,0,0,1,0,0); cx.fillStyle = "#fff"; cx.fillRect(0,0,W,H);
+  cx.save(); cx.scale(1, A);                       // draw in "square" space of height H/A
+  const SH = H / A, R = Math.min(W*.25, SH*.42) * (1 + level*.05), X = W*.74, Y = SH*.36, ang = t/2600;
+  // disc
+  const g = cx.createRadialGradient(X, Y, R*.2, X, Y, R); g.addColorStop(0,"#222"); g.addColorStop(1,"#000");
+  cx.fillStyle = g; cx.beginPath(); cx.arc(X, Y, R, 0, Math.PI*2); cx.fill();
+  // grooves
+  for (let r = R*.38; r < R*.98; r += 2.6){ cx.strokeStyle = `rgba(255,255,255,${.04 + .04*Math.sin(r*.7) + level*.2})`; cx.lineWidth = .9; cx.beginPath(); cx.arc(X, Y, r, 0, Math.PI*2); cx.stroke(); }
+  // rotating sheen
+  for (let k=0;k<2;k++){ const a0 = ang + k*Math.PI; cx.fillStyle = `rgba(255,255,255,${.26 + level*.3})`; cx.beginPath(); cx.moveTo(X,Y); cx.arc(X, Y, R*.97, a0, a0 + .32); cx.closePath(); cx.fill(); }
+  // label
+  cx.fillStyle = "#e9e9e9"; cx.beginPath(); cx.arc(X, Y, R*.34, 0, Math.PI*2); cx.fill();
+  cx.save(); cx.translate(X, Y); cx.rotate(ang*2); cx.fillStyle = "#000"; cx.font = `800 ${R*.13}px Syne, Arial`; cx.textAlign = "center"; cx.textBaseline = "middle";
+  cx.fillText("JDV", 0, -R*.12); cx.font = `700 ${R*.07}px Archivo, Arial`; cx.fillText("SIDE A — 33⅓", 0, R*.1); cx.restore();
+  cx.fillStyle = "#fff"; cx.beginPath(); cx.arc(X, Y, R*.03, 0, Math.PI*2); cx.fill();
+  cx.restore();
+  // wordmark (difference so it inverts over the disc)
+  cx.globalCompositeOperation = "difference"; cx.fillStyle = "#fff";
+  cx.font = `800 ${H*.56}px Syne, Archivo, Arial`; cx.textBaseline = "alphabetic"; cx.textAlign = "left";
+  const tw = cx.measureText("JUDAVI").width, sx = (W*.97)/tw;
+  cx.save(); cx.translate(W*.015, H*.97); cx.scale(sx, 1); cx.fillText("JUDAVI", 0, 0); cx.restore();
+  cx.globalCompositeOperation = "source-over";
+  // to characters
+  const d = cx.getImageData(0,0,W,H).data; let out = "";
+  const glitchRow = level > .35 ? Math.floor(Math.random()*H) : -1;
+  for (let y=0;y<H;y++){
+    let line = "";
+    for (let x=0;x<W;x++){ const i = (y*W + x)*4, lum = (d[i]*.3 + d[i+1]*.59 + d[i+2]*.11)/255;
+      const n = (Math.sin(x*12.99 + y*78.23 + Math.floor(t/140))*43758.5) % 1;
+      const v = Math.min(.999, Math.max(0, 1 - lum + (n - .5)*.07));
+      line += RAMP[Math.floor(v * RAMP.length)]; }
+    if (y === glitchRow) line = line.slice(6) + line.slice(0,6);
+    out += line + "\n"; }
+  pre.textContent = out;
 }
-function renderCrate(){
-  const list = RELEASES.filter(r => active==="all" || r.roles.includes(active));
-  const shown = expanded.rel ? list : list.slice(0, LIMIT.rel);
-  document.getElementById("crate").innerHTML = shown.map(r => {
-    const inner = `<div class="img">${r.cover?`<img src="${esc(r.cover)}" alt="${esc(r.title)} — ${esc(r.artist)}" loading="lazy">`:""}${r.isNew?`<span class="pill">NEW</span>`:""}</div>
-      <div class="txt"><b title="${esc(r.title)}">${esc(r.title)}</b><span class="ar mid" title="${esc(r.artist)}${r.note?" — "+esc(r.note):""}">${esc(r.artist)}</span><span class="mono mid">${r.roles.map(k=>ROLE_SHORT[k]).join(" · ")}</span></div>`;
-    return r.link ? `<a class="it" href="${esc(r.link)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="it">${inner}</div>`;
+let last = 0;
+function loop(t){ if (analyser){ analyser.getByteFrequencyData(freq); let s=0; for (let i=0;i<32;i++) s += freq[i]; level = s/(32*255); } else level *= .9;
+  if (t - last > 66){ frame(t); last = t; } requestAnimationFrame(loop); }
+function startAscii(){ measure(); if (reduce) frame(0); else requestAnimationFrame(loop); }
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(startAscii);
+let rT; addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(() => { measure(); frame(performance.now()); }, 150); });
+
+/* ===== RELEASES ===== */
+let active = "all"; const opened = { rel:false };
+function moreBtn(id, key, total){
+  const b = document.getElementById(id); b.hidden = total <= LIMIT[key];
+  b.innerHTML = opened[key] ? `<span>[−] Collapse</span><span>${p3(total)}</span>` : `<span>[+] Load more</span><span>+${p3(total-LIMIT[key])}</span>`;
+  b.onclick = () => { const c = opened[key]; opened[key] = !opened[key]; render[key](); if (c) document.getElementById("releases").scrollIntoView(); };
+}
+function renderFilters(){ document.getElementById("filters").innerHTML = FILTERS.map(([k,l]) => `<button type="button" data-k="${k}" aria-pressed="${k===active}">[${k===active?"●":" "}] ${l}</button>`).join(""); }
+function renderGrid(){
+  const list = RELEASES.filter(r => active==="all" || r.roles.includes(active)), shown = opened.rel ? list : list.slice(0, LIMIT.rel);
+  document.getElementById("grid").innerHTML = shown.map(r => {
+    const body = `${r.isNew?`<span class="new">NEW!</span>`:""}<div class="top up"><span class="dot">No.${r.no}</span><span class="grey">${/OST/.test(r.title+r.artist)?"OST":"SINGLE"}</span></div>
+      <div class="img">${r.cover?`<img src="${esc(r.cover)}" alt="${esc(r.title)} — ${esc(r.artist)}" loading="lazy">`:""}</div>
+      <h3 class="kr">${esc(r.title)}</h3><div class="kr">${esc(r.artist)}</div><div class="bot up grey"><span>${r.roles.map(k=>`[${ROLE[k]}]`).join("")}</span><span>©</span></div>`;
+    return r.link ? `<a class="cell" href="${esc(r.link)}" target="_blank" rel="noopener">${body}</a>` : `<article class="cell">${body}</article>`;
   }).join("");
-  moreBtn("more-rel", "rel", list.length, "releases");
+  moreBtn("more-rel", "rel", list.length);
 }
-document.getElementById("filters").addEventListener("click", e => {
-  const b = e.target.closest("button"); if(!b) return;
-  active = b.dataset.k; expanded.rel = false; renderFilters(); renderCrate();
-});
+document.getElementById("filters").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; active = b.dataset.k; opened.rel = false; renderFilters(); renderGrid(); });
+
+/* ===== STAGE: poster carousel ===== */
 function renderStage(){
-  const list = STAGE.filter(s => s !== HERO);
-  document.getElementById("tracks").innerHTML = (expanded.stage ? list : list.slice(0, LIMIT.stage)).map(s => `
-  <div class="tr">
-    <span class="yr mono mid">${s.year ?? "—"}</span>
-    <div class="th">${s.img?`<img src="${esc(s.img)}" alt="" loading="lazy">`:""}</div>
-    <div class="ti cond">${s.isNew?`<span class="pill">NEW</span><br>`:""}${esc(s.what)}${s.detail?`<small>${esc(s.detail)}</small>`:""}</div>
-    <span class="cr mono">${esc(s.tag).toUpperCase()}</span>
-    <span class="ar cond" aria-hidden="true">→</span>
-  </div>`).join("");
-  moreBtn("more-stage", "stage", list.length, "stage");
+  const box = document.getElementById("posters");
+  box.innerHTML = STAGE.map((s,i) => `
+    <figure class="pc">
+      <div class="img">${(s.hero||s.img)?`<img src="${esc(s.hero||s.img)}" alt="${esc(s.what)}" loading="${i<3?"eager":"lazy"}" draggable="false">`:""}${s.isNew?`<span class="new">NEW!</span>`:""}</div>
+      <figcaption>
+        <div class="row up"><span class="dot">S.${String(STAGE.length-i).padStart(2,"0")} — ${s.year ?? "——"}</span><span>${esc(s.tag)}</span></div>
+        <h3 class="kr">${esc(s.what.split(" — ")[0])}${s.what.includes(" — ")?`<span class="cond up">${esc(s.what.split(" — ").slice(1).join(" — ").replace(/"/g,""))}</span>`:""}</h3>
+        ${s.detail?`<p class="kr">${esc(s.detail)}</p>`:""}
+      </figcaption>
+    </figure>`).join("");
+  const cnt = document.getElementById("st-cnt"), bar = document.getElementById("st-bar"), N = STAGE.length;
+  const step = () => { const c = box.querySelector(".pc"); return c ? c.getBoundingClientRect().width + parseFloat(getComputedStyle(box).columnGap || getComputedStyle(box).gap || 0) : 300; };
+  const upd = () => { const i = Math.min(N-1, Math.round(box.scrollLeft / step())); cnt.textContent = `${String(i+1).padStart(2,"0")} / ${String(N).padStart(2,"0")}`;
+    const max = box.scrollWidth - box.clientWidth; bar.style.width = `${Math.max(8, (max ? box.scrollLeft/max : 0)*100)}%`; };
+  box.addEventListener("scroll", upd, {passive:true}); upd();
+  document.getElementById("st-prev").onclick = () => box.scrollBy({left:-step(), behavior:"smooth"});
+  document.getElementById("st-next").onclick = () => box.scrollBy({left: step(), behavior:"smooth"});
+  box.addEventListener("keydown", e => { if (e.key==="ArrowRight"){ box.scrollBy({left:step(),behavior:"smooth"}); e.preventDefault(); } if (e.key==="ArrowLeft"){ box.scrollBy({left:-step(),behavior:"smooth"}); e.preventDefault(); } });
+  // mouse drag (touch uses native scroll)
+  let down = false, sx = 0, sl = 0, moved = 0;
+  box.addEventListener("pointerdown", e => { if (e.pointerType !== "mouse") return; down = true; moved = 0; sx = e.clientX; sl = box.scrollLeft; box.classList.add("drag"); box.setPointerCapture(e.pointerId); });
+  box.addEventListener("pointermove", e => { if (!down) return; const dx = e.clientX - sx; moved = Math.max(moved, Math.abs(dx)); box.scrollLeft = sl - dx; });
+  const end = () => { if (!down) return; down = false; box.classList.remove("drag"); const i = Math.round(box.scrollLeft / step()); box.scrollTo({left: i*step(), behavior:"smooth"}); };
+  box.addEventListener("pointerup", end); box.addEventListener("pointercancel", end);
 }
-const render = { rel: renderCrate, stage: renderStage };
-document.getElementById("film-grid").innerHTML = FILM.map(f => `
-  <div class="f">${f.isNew?`<span class="pill">NEW</span>`:""}<span class="mono mid">${esc(f.kind).toUpperCase()}</span><h3 class="cond">${esc(f.title)}</h3><p class="kr">${esc(f.desc)}</p></div>`).join("");
+const render = { rel: renderGrid };
+renderFilters(); renderGrid(); renderStage();
 
-renderFilters(); renderCrate(); renderStage();
+/* ===== FILM ===== */
+document.getElementById("film-list").innerHTML = FILM.map(f => { const [k, y] = f.kind.split(" · ");
+  return `<li><span class="dot" style="font-size:14px">${y||"——"}</span><b class="kr">${esc(f.title)}${f.isNew?`<span class="pill">NEW</span>`:""}</b><span class="d up">${esc(k)} — <span class="kr" style="text-transform:none">${esc(f.desc)}</span></span></li>`; }).join("");
 
-/* demo reel player */
+/* ===== DEMO REEL: ASCII waveform ===== */
 (function(){
-  const reel = document.getElementById("reel"), btn = document.getElementById("reel-play"),
-        cv = document.getElementById("reel-wave"), audio = document.getElementById("reel-audio"),
-        timeEl = document.getElementById("reel-time");
-  document.getElementById("reel-title").textContent = DEMO.title;
-  document.getElementById("reel-sub").textContent = DEMO.src ? DEMO.sub : "COMING SOON";
-  const fmt = t => !isFinite(t) ? "--:--" : `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,"0")}`;
-  let peaks = Array.from({length:160}, (_,i) => {
-    const x = Math.sin(i*12.9898)*43758.5453, n = x - Math.floor(x);
-    return Math.max(.12, Math.min(1, (.3+.6*Math.abs(Math.sin(i/160*Math.PI*2.6)))*(.45+.55*n)));
-  });
-  let hover = -1;
+  const btn = document.getElementById("reel-play"), wave = document.getElementById("wave"), audio = document.getElementById("reel-audio"), timeEl = document.getElementById("reel-time");
+  document.getElementById("reel-meta").textContent = DEMO.meta;
+  const BL = " ▁▂▃▄▅▆▇█";
+  const f2 = t => !isFinite(t) ? "--:--" : `${String(Math.floor(t/60)).padStart(2,"0")}:${String(Math.floor(t%60)).padStart(2,"0")}`;
+  let peaks = Array.from({length:400}, (_,i) => { const x = Math.sin(i*12.9898)*43758.5453, n = x-Math.floor(x); return (.3+.6*Math.abs(Math.sin(i/400*Math.PI*2.6)))*(.4+.6*n); });
+  function cw(){ const s = document.createElement("span"); s.textContent = "█".repeat(40); s.style.cssText="position:absolute;visibility:hidden;white-space:pre"; wave.appendChild(s); const w = s.getBoundingClientRect().width/40; s.remove(); return w; }
+  let N = 80;
   function draw(){
-    const dpr = window.devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
-    if (!w) return;
-    cv.width = Math.round(w*dpr); cv.height = Math.round(h*dpr);
-    const x = cv.getContext("2d"); x.setTransform(dpr,0,0,dpr,0,0); x.clearRect(0,0,w,h);
-    const N = Math.max(40, Math.floor(w/4)), bw = 2, step = w/N;
-    const prog = audio.duration ? audio.currentTime/audio.duration : 0;
-    for (let i=0;i<N;i++){
-      const p = peaks[Math.floor(i/N*peaks.length)], bh = Math.max(2, p*(h-2)), f = (i+.5)/N;
-      x.fillStyle = f <= prog ? "#f2f2f0" : (hover >= 0 && f <= hover ? "#86867f" : "#3a3a37");
-      x.fillRect(Math.round(i*step), (h-bh)/2, bw, bh);
-    }
+    const prog = audio.duration ? audio.currentTime/audio.duration : 0, cut = Math.floor(prog*N);
+    let top = "", bot = "";
+    for (let i=0;i<N;i++){ const p = peaks[Math.floor(i/N*peaks.length)], h = Math.round(p*16);
+      const a = BL[Math.max(0,Math.min(8,h-8))], b = BL[Math.min(8,h)]; top += a; bot += b; }
+    const wrap = s => `<b>${s.slice(0,cut)}</b>${s.slice(cut)}`;
+    wave.innerHTML = wrap(top) + "\n" + wrap(bot);
   }
-  new ResizeObserver(draw).observe(cv);
-  async function loadPeaks(){
-    try{
-      const buf = await (await fetch(DEMO.src)).arrayBuffer();
-      const ctx = new (window.AudioContext || window.webkitAudioContext)();
-      const data = (await ctx.decodeAudioData(buf)).getChannelData(0); ctx.close && ctx.close();
-      const B = 320, size = Math.floor(data.length/B), out = [];
-      for (let b=0;b<B;b++){ let m=0; for (let j=b*size;j<(b+1)*size;j+=16){ const v=Math.abs(data[j]); if(v>m) m=v; } out.push(m); }
-      const max = Math.max(...out) || 1; peaks = out.map(v => Math.max(.06, v/max)); draw();
-    }catch(e){ /* keep placeholder shape */ }
-  }
-  if (!DEMO.src){
-    reel.classList.add("empty");
-    btn.setAttribute("aria-label","Demo reel coming soon");
-    timeEl.textContent = "--:--";
-    return;
-  }
-  audio.src = DEMO.src; loadPeaks();
-  const seek = r => { if (audio.duration){ audio.currentTime = Math.max(0,Math.min(1,r))*audio.duration; draw(); } };
-  btn.addEventListener("click", () => audio.paused ? audio.play() : audio.pause());
-  audio.addEventListener("play", () => { reel.classList.add("playing"); btn.setAttribute("aria-label","Pause demo reel"); });
-  audio.addEventListener("pause", () => { reel.classList.remove("playing"); btn.setAttribute("aria-label","Play demo reel"); });
-  audio.addEventListener("loadedmetadata", () => { timeEl.innerHTML = `0:00 <span class="mid">/ ${fmt(audio.duration)}</span>`; });
-  audio.addEventListener("timeupdate", () => {
-    timeEl.innerHTML = `${fmt(audio.currentTime)} <span class="mid">/ ${fmt(audio.duration)}</span>`;
-    cv.setAttribute("aria-valuenow", Math.round(audio.currentTime/(audio.duration||1)*100)); draw();
-  });
+  function size(){ N = Math.max(30, Math.floor(wave.clientWidth / cw())); draw(); }
+  new ResizeObserver(size).observe(wave);
+  if (!DEMO.src){ btn.disabled = true; return; }
+  audio.src = DEMO.src;
+  (async()=>{ try{ const buf = await (await fetch(DEMO.src)).arrayBuffer(); const ctx = new (window.AudioContext||window.webkitAudioContext)();
+    const data = (await ctx.decodeAudioData(buf)).getChannelData(0); ctx.close && ctx.close();
+    const B=400, sz=Math.floor(data.length/B), out=[]; for(let b=0;b<B;b++){let m=0;for(let j=b*sz;j<(b+1)*sz;j+=16){const v=Math.abs(data[j]);if(v>m)m=v;}out.push(m);}
+    const mx=Math.max(...out)||1; peaks=out.map(v=>v/mx); draw(); }catch(e){} })();
+  let actx = null;
+  btn.onclick = () => {
+    if (!actx){ try{ actx = new (window.AudioContext||window.webkitAudioContext)(); const src = actx.createMediaElementSource(audio); analyser = actx.createAnalyser(); analyser.fftSize = 256; freq = new Uint8Array(analyser.frequencyBinCount); src.connect(analyser); analyser.connect(actx.destination); }catch(e){} }
+    if (actx && actx.state === "suspended") actx.resume();
+    audio.paused ? audio.play() : audio.pause();
+  };
+  audio.addEventListener("play", () => { btn.textContent = "❚❚ PAUSE"; btn.setAttribute("aria-label","Pause demo reel"); });
+  audio.addEventListener("pause", () => { btn.textContent = "▶ PLAY"; btn.setAttribute("aria-label","Play demo reel"); });
+  audio.addEventListener("loadedmetadata", () => { timeEl.textContent = `00:00 / ${f2(audio.duration)}`; });
+  audio.addEventListener("timeupdate", () => { timeEl.textContent = `${f2(audio.currentTime)} / ${f2(audio.duration)}`; wave.setAttribute("aria-valuenow", Math.round(audio.currentTime/(audio.duration||1)*100)); draw(); });
   audio.addEventListener("ended", () => { audio.currentTime = 0; draw(); });
-  cv.addEventListener("click", e => { const r = cv.getBoundingClientRect(); seek((e.clientX-r.left)/r.width); });
-  cv.addEventListener("mousemove", e => { const r = cv.getBoundingClientRect(); hover = (e.clientX-r.left)/r.width; draw(); });
-  cv.addEventListener("mouseleave", () => { hover = -1; draw(); });
-  cv.addEventListener("keydown", e => {
-    if (!audio.duration) return;
-    if (e.key === "ArrowRight") { audio.currentTime = Math.min(audio.duration, audio.currentTime+5); e.preventDefault(); }
-    if (e.key === "ArrowLeft") { audio.currentTime = Math.max(0, audio.currentTime-5); e.preventDefault(); }
-    if (e.key === " " || e.key === "Enter") { btn.click(); e.preventDefault(); }
-  });
+  wave.addEventListener("click", e => { const r = wave.getBoundingClientRect(); if (audio.duration){ audio.currentTime = Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*audio.duration; draw(); } });
+  wave.addEventListener("keydown", e => { if (!audio.duration) return;
+    if (e.key==="ArrowRight"){ audio.currentTime=Math.min(audio.duration,audio.currentTime+5); e.preventDefault(); }
+    if (e.key==="ArrowLeft"){ audio.currentTime=Math.max(0,audio.currentTime-5); e.preventDefault(); }
+    if (e.key===" "||e.key==="Enter"){ btn.click(); e.preventDefault(); } });
 })();
 </script>
 </body>
