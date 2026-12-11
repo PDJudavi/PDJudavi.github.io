@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Judavi(주다비) — 서울 기반 K-pop 작곡가·편곡가·프로듀서. 무대편곡, 발매곡 작사·작곡·편곡, 영화·드라마 OST 작업. Composer, arranger and producer based in Seoul.">
+<meta name="description" content="Judavi — K-pop composer, arranger and producer based in Seoul. Idol stage arrangements, release credits (lyrics, composition, arrangement) and film & drama OST.">
 <link rel="canonical" href="https://judavi.kr/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://judavi.kr/">
-<meta property="og:title" content="JUDAVI (주다비) — Composer · Arranger · Producer">
-<meta property="og:description" content="K-pop releases, idol stage arrangements and OST. 작사 · 작곡 · 편곡 · 보컬 디렉팅">
+<meta property="og:title" content="JUDAVI — Composer · Arranger · Producer">
+<meta property="og:description" content="K-pop releases, idol stage arrangements and OST. Lyrics · Composition · Arrangement · Vocal directing">
 <meta property="og:image" content="https://judavi.kr/stage/nssign-two-rooms.webp">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Judavi","alternateName":["주다비","JUDAVI"],"jobTitle":"Composer, Arranger, Producer","url":"https://judavi.kr/","sameAs":["https://www.instagram.com/4824wavy/"],"address":{"@type":"PostalAddress","addressLocality":"Seoul","addressCountry":"KR"}}
 </script>
-<title>JUDAVI (주다비) — Composer · Arranger · Producer</title>
+<title>JUDAVI — Composer · Arranger · Producer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap">
@@ -216,7 +216,7 @@ footer{display:flex;justify-content:space-between;gap:12px;padding:10px var(--g)
     <g filter="url(#rough)"><circle cx="100" cy="100" r="88" fill="none" style="stroke:var(--pink)" stroke-width="7" stroke-dasharray="180 6 60 4 220 8"/><circle cx="100" cy="100" r="64" fill="none" style="stroke:var(--pink)" stroke-width="2"/></g>
     <text><textPath href="#circ">JUDAVI ✳ DEMO REEL ✳ SEOUL ✳ PROD 2026 ✳ NOT FOR SALE ✳</textPath></text>
   </svg>
-  <div class="over"><div class="t1 smudge"><b>Songs,</b> <i>STAGES</i><br><b>&amp; arrangements</b> <i>FOR K-POP</i></div><div class="kr">작사 · 작곡 · 편곡 · 보컬 디렉팅</div></div>
+  <div class="over"><div class="t1 smudge"><b>Songs,</b> <i>STAGES</i><br><b>&amp; arrangements</b> <i>FOR K-POP</i></div><div>Lyrics · Composition · Arrangement · Vocal directing</div></div>
   <div class="corners up"><span>⌐ CE ©</span><svg class="barcode" id="bc1" viewBox="0 0 180 22" preserveAspectRatio="none" aria-hidden="true"></svg><span>¬ Index 001—<span id="idx-total"></span></span></div>
 </section>
 
@@ -264,30 +264,30 @@ const GENRES = ["Hyperpop","Pop","Band","DnB","UK Garage","French House","Boom B
 // roles: W = Lyrics/Written, C = Composed, A = Arranged, V = Vocal Directing
 // cover: image URL or data URI (null → generated sleeve) / link: streaming URL / year: release year
 const RELEASES = [
-  {artist:"강승식", title:"우리가 담긴 계절", cover:"covers/6a5794c229381.webp", roles:["C","A"], isNew:true},
-  {artist:"Crush", title:"Sweet Love", cover:"covers/6942e17e35ccf.webp", roles:["C","A"], note:"취향저격 그녀 X Crush"},
-  {artist:"존 노 John Noh", title:"Birth OST", cover:"covers/6942e17112578.webp", roles:["C","A"], note:"우리가 함께 한다는 것은 · lumen"},
-  {artist:"유희도", title:"List (リスト)", cover:"covers/6942e1708118a.webp", roles:["C","A"]},
-  {artist:"김성중", title:"Spotlight", cover:"covers/6942e1705ae0c.webp", roles:["W","C","A"]},
+  {artist:"Kang Seung Sik", title:"The Season of Us", cover:"covers/6a5794c229381.webp", roles:["C","A"], isNew:true},
+  {artist:"Crush", title:"Sweet Love", cover:"covers/6942e17e35ccf.webp", roles:["C","A"], note:"My Type Girl X Crush"},
+  {artist:"John Noh", title:"Birth OST", cover:"covers/6942e17112578.webp", roles:["C","A"], note:"Being Together · lumen"},
+  {artist:"Yoo Heedo", title:"List (リスト)", cover:"covers/6942e1708118a.webp", roles:["C","A"]},
+  {artist:"Kim Seongjung", title:"Spotlight", cover:"covers/6942e1705ae0c.webp", roles:["W","C","A"]},
   {artist:"SHIN WONHO", title:"Placebo", cover:"covers/69ac6cc33da0a.webp", roles:["A"], note:"ONE — Track 04"},
-  {artist:"bigguyrobin", title:"참 우스운 일이야", cover:"covers/697ae3cab9767.webp", roles:["A"], note:"feat. 예디안"},
+  {artist:"bigguyrobin", title:"Funny Thing", cover:"covers/697ae3cab9767.webp", roles:["A"], note:"feat. Yedian"},
   {artist:"WISH", title:"Snow and you", cover:"covers/694a0f8f83081.webp", roles:["V"], note:"swingBY PROJECT Vol.1"},
   {artist:"TOMi", title:"Take my hand", cover:"covers/6942e32490526.webp", roles:["W","C","A"]},
   {artist:"Great Guys", title:"RUN", cover:"covers/6942e17112ee2.webp", roles:["C","A"]},
   {artist:"DOJEHYUN", title:"NTNS", cover:"covers/6942e1705b504.webp", roles:["W","C","A"]},
-  {artist:"건민 of B.I.G.", title:"Senorita", cover:"covers/6942f351964be.webp", roles:["C","A"]},
+  {artist:"Gunmin of B.I.G.", title:"Senorita", cover:"covers/6942f351964be.webp", roles:["C","A"]},
   {artist:"seoseo", title:"Back and Forth", cover:"covers/6942e1705ba7f.webp", roles:["C","A"]},
-  {artist:"곽창석", title:"하루", cover:"covers/6942efe474a07.webp", roles:["A"]},
+  {artist:"Kwak Changseok", title:"Haru", cover:"covers/6942efe474a07.webp", roles:["A"]},
   {artist:"Bestie", title:"Where R U?", cover:"covers/6942e8c84cbac.webp", roles:["A"]},
   {artist:"10/10", title:"Cliche", cover:"covers/6942e17053579.webp", roles:["C","A"]},
-  {artist:"취향상점 Tasty Shop", title:"모든 그대", cover:"covers/6942e3256e18b.webp", roles:["V"]},
+  {artist:"Tasty Shop", title:"All of You", cover:"covers/6942e3256e18b.webp", roles:["V"]},
   {artist:"ZEZE", title:"Glow", cover:"covers/69689e5f547e6.webp", roles:["W","C","A"]},
   {artist:"ZEZE", title:"Selfish", cover:"covers/6942e170eac77.webp", roles:["C","A"]},
   {artist:"ZEZE", title:"ICY MAN (feat. ma1ro)", cover:"covers/6942e1705beb2.webp", roles:["W","C","A"]},
   {artist:"Standard1", title:"Valenza", cover:"covers/6942e17110956.webp", roles:["A"]},
   {artist:"Standard1", title:"Valenza (Remix)", cover:"covers/694399aeafba4.webp", roles:["C","A"]},
   {artist:"judavi, ma1ro", title:"WANT U!", cover:"covers/6942e1705e66a.webp", roles:["C","A"]},
-  {artist:"Judavi, ma1ro", title:"싸우지말자", cover:"covers/6942e17058d25.webp", roles:["C","A"]},
+  {artist:"Judavi, ma1ro", title:"Let's Not Fight", cover:"covers/6942e17058d25.webp", roles:["C","A"]},
   {artist:"Black Combat OST", title:"CIVIL WAR", cover:"covers/6942e1705e6ff.webp", roles:["C","A"], note:"Tussle Over · Fall out"},
 ];
 
@@ -295,21 +295,21 @@ const STAGE = [
   {year:2026, img:"stage/nssign-two-rooms.webp", what:"n.SSign — Special Session \"TWO ROOMS\"", detail:"Japan tour · Osaka, Fukuoka, Tokyo, Hokkaido, Sendai, Nagoya", tag:"Arrangement", isNew:true, hero:"stage/nssign-two-rooms-hd.webp"},
   {year:2026, img:"stage/p1h-encore.webp", what:"P1Harmony — MOST WANTED ENCORE", detail:"JIUNG · THEO · SOUL solo stages", tag:"Arrangement · Composed"},
   {year:2025, img:"stage/keeho-xmas.webp", what:"KEEHO of P1Harmony — The Christmas Song", detail:"Cover", tag:"Arrangement · Instrumental"},
-  {year:2025, img:"stage/fnc-kingdom.webp", what:"FNC KINGDOM 10th Anniversary", detail:"SOUL (P1Harmony) solo · 유태양 (SF9) solo", tag:"Arrangement · Instrumental"},
-  {year:2024, img:"stage/ncpt-whale.webp", what:"NCPT — 고래 (I'll Dive In To You)", detail:"Cover", tag:"Arrangement"},
-  {year:2023, img:"stage/mbc-mc-special.webp", what:"MBC 쇼! 음악중심 MC Special", detail:"설윤 · 이정하 · 영훈", tag:"Instrumental"},
-  {year:2019, img:"stage/g-egg-japan.webp", what:"G-EGG Project Japan", detail:"희도 'List' · 건민 'Senorita' (B.I.G.)", tag:"Arrangement"},
-  {year:2019, img:"stage/welcome2life.webp", what:"MBC Drama '웰컴2라이프' Live Session", detail:"", tag:"Written · Composed · Arranged"},
+  {year:2025, img:"stage/fnc-kingdom.webp", what:"FNC KINGDOM 10th Anniversary", detail:"SOUL (P1Harmony) solo · Yoo Taeyang (SF9) solo", tag:"Arrangement · Instrumental"},
+  {year:2024, img:"stage/ncpt-whale.webp", what:"NCPT — Whale (I'll Dive In To You)", detail:"Cover", tag:"Arrangement"},
+  {year:2023, img:"stage/mbc-mc-special.webp", what:"MBC Show! Music Core — MC Special", detail:"Sullyoon · Lee Jungha · Younghoon", tag:"Instrumental"},
+  {year:2019, img:"stage/g-egg-japan.webp", what:"G-EGG Project Japan", detail:"Heedo 'List' · Gunmin 'Senorita' (B.I.G.)", tag:"Arrangement"},
+  {year:2019, img:"stage/welcome2life.webp", what:"MBC Drama — Welcome 2 Life Live Session", detail:"", tag:"Written · Composed · Arranged"},
   {year:null, img:"stage/3ye-live.webp", what:"3YE Live Concert", detail:"Marionette · Lumberjack (Acoustic ver.)", tag:"Arrangement"},
 ];
 
 const FILM = [
-  {kind:"Short Film · 2026", title:"성장통", desc:"단편영화 음악", isNew:true},
-  {kind:"Short Film · 2021", title:"존재", desc:"단편영화 음악"},
-  {kind:"Film OST · 2022", title:"탄생 (Birth)", desc:"존 노 — 우리가 함께 한다는 것은 · lumen · Composition & arrangement"},
+  {kind:"Short Film · 2026", title:"Growing Pains", desc:"Original music", isNew:true},
+  {kind:"Short Film · 2021", title:"Existence", desc:"Original music"},
+  {kind:"Film OST · 2022", title:"Birth", desc:"John Noh — Being Together · lumen · Composition & arrangement"},
   {kind:"OST", title:"Black Combat — CIVIL WAR", desc:"Tussle Over · Fall out"},
-  {kind:"MBC Drama · 2019", title:"웰컴2라이프", desc:"Live session — Written, composed & arranged"},
-  {kind:"Drama OST", title:"취향저격 그녀", desc:"Crush — Sweet Love"},
+  {kind:"MBC Drama · 2019", title:"Welcome 2 Life", desc:"Live session — Written, composed & arranged"},
+  {kind:"Drama OST", title:"My Type Girl", desc:"Crush — Sweet Love"},
 ];
 /* ===== END DATA ===== */
 
