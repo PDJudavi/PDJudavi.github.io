@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://judavi.kr/">
 <meta property="og:title" content="JUDAVI (주다비) — Composer · Arranger · Producer">
-<meta property="og:description" content="K-pop releases, idol stage arrangements and film scoring. 작사 · 작곡 · 편곡 · 스코어링">
+<meta property="og:description" content="K-pop releases, idol stage arrangements and OST. 작사 · 작곡 · 편곡 · 보컬 디렉팅">
 <meta property="og:image" content="https://judavi.kr/stage/nssign-two-rooms.webp">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Judavi","alternateName":["주다비","JUDAVI"],"jobTitle":"Composer, Arranger, Producer","url":"https://judavi.kr/","sameAs":["https://www.instagram.com/4824wavy/"],"address":{"@type":"PostalAddress","addressLocality":"Seoul","addressCountry":"KR"}}
@@ -216,7 +216,7 @@ footer{display:flex;justify-content:space-between;gap:12px;padding:10px var(--g)
     <g filter="url(#rough)"><circle cx="100" cy="100" r="88" fill="none" style="stroke:var(--pink)" stroke-width="7" stroke-dasharray="180 6 60 4 220 8"/><circle cx="100" cy="100" r="64" fill="none" style="stroke:var(--pink)" stroke-width="2"/></g>
     <text><textPath href="#circ">JUDAVI ✳ DEMO REEL ✳ SEOUL ✳ PROD 2026 ✳ NOT FOR SALE ✳</textPath></text>
   </svg>
-  <div class="over"><div class="t1 smudge"><b>Songs,</b> <i>STAGES</i><br><b>&amp; scores</b> <i>FOR K-POP</i></div><div class="kr">작사 · 작곡 · 편곡 · 스코어링 · 보컬 디렉팅</div></div>
+  <div class="over"><div class="t1 smudge"><b>Songs,</b> <i>STAGES</i><br><b>&amp; arrangements</b> <i>FOR K-POP</i></div><div class="kr">작사 · 작곡 · 편곡 · 보컬 디렉팅</div></div>
   <div class="corners up"><span>⌐ CE ©</span><svg class="barcode" id="bc1" viewBox="0 0 180 22" preserveAspectRatio="none" aria-hidden="true"></svg><span>¬ Index 001—<span id="idx-total"></span></span></div>
 </section>
 
@@ -243,13 +243,13 @@ footer{display:flex;justify-content:space-between;gap:12px;padding:10px var(--g)
 
 
 <section class="film" id="film">
-  <div class="corners up"><div><div class="big">2019—<br>2026</div><div style="margin-top:6px">Absolutely no<br>silence reserved</div></div><div style="text-align:right">⌐ Score<br>/ OST<br>Not a real<br>soundtrack™ ¬</div></div>
+  <div class="corners up"><div><div class="big">2019—<br>2026</div><div style="margin-top:6px">Absolutely no<br>silence reserved</div></div><div style="text-align:right">⌐ Film<br>/ OST<br>Not a real<br>soundtrack™ ¬</div></div>
   <h2>Film <span>&amp; OST</span></h2>
   <ol id="film-list"></ol>
 </section>
 
 <section class="contact" id="contact">
-  <div class="l up"><span>(05) Enquiries</span><span class="grey">Publishing<br>Song camps<br>Stage arrangement<br>Score / OST</span></div>
+  <div class="l up"><span>(05) Enquiries</span><span class="grey">Publishing<br>Song camps<br>Stage arrangement<br>OST</span></div>
   <div class="oval"><div class="wide w">judavi.</div><div class="s up">Seoul — <span id="yr2"></span></div></div>
   <div class="r up"><a class="ig" href="https://www.instagram.com/4824wavy/" target="_blank" rel="noopener">@4824wavy ↗</a><a href="https://judavi.kr/">judavi.kr</a><svg class="barcode" id="bc2" viewBox="0 0 180 22" preserveAspectRatio="none" style="width:180px" aria-hidden="true"></svg><span id="prod2"></span></div>
 </section>
@@ -261,12 +261,12 @@ const SITE = { updated: "2026-12" };
 
 const GENRES = ["Hyperpop","Pop","Band","DnB","UK Garage","French House","Boom Bap","Hyper Hip-hop","90's","Mid-tempo","Ballad","OST"];
 
-// roles: W = Lyrics/Written, C = Composed, A = Arranged, V = Vocal Directing, S = Scoring
+// roles: W = Lyrics/Written, C = Composed, A = Arranged, V = Vocal Directing
 // cover: image URL or data URI (null → generated sleeve) / link: streaming URL / year: release year
 const RELEASES = [
   {artist:"강승식", title:"우리가 담긴 계절", cover:"covers/6a5794c229381.webp", roles:["C","A"], isNew:true},
   {artist:"Crush", title:"Sweet Love", cover:"covers/6942e17e35ccf.webp", roles:["C","A"], note:"취향저격 그녀 X Crush"},
-  {artist:"존 노 John Noh", title:"Birth OST", cover:"covers/6942e17112578.webp", roles:["C","A","S"], note:"우리가 함께 한다는 것은 · lumen"},
+  {artist:"존 노 John Noh", title:"Birth OST", cover:"covers/6942e17112578.webp", roles:["C","A"], note:"우리가 함께 한다는 것은 · lumen"},
   {artist:"유희도", title:"List (リスト)", cover:"covers/6942e1708118a.webp", roles:["C","A"]},
   {artist:"김성중", title:"Spotlight", cover:"covers/6942e1705ae0c.webp", roles:["W","C","A"]},
   {artist:"SHIN WONHO", title:"Placebo", cover:"covers/69ac6cc33da0a.webp", roles:["A"], note:"ONE — Track 04"},
@@ -304,9 +304,9 @@ const STAGE = [
 ];
 
 const FILM = [
-  {kind:"Short Film · 2026", title:"성장통", desc:"단편영화 음악 · Original score", isNew:true},
-  {kind:"Short Film · 2021", title:"존재", desc:"단편영화 음악 · Original score"},
-  {kind:"Film OST · 2022", title:"탄생 (Birth)", desc:"존 노 — 우리가 함께 한다는 것은 · lumen · Composition, arrangement & scoring"},
+  {kind:"Short Film · 2026", title:"성장통", desc:"단편영화 음악", isNew:true},
+  {kind:"Short Film · 2021", title:"존재", desc:"단편영화 음악"},
+  {kind:"Film OST · 2022", title:"탄생 (Birth)", desc:"존 노 — 우리가 함께 한다는 것은 · lumen · Composition & arrangement"},
   {kind:"OST", title:"Black Combat — CIVIL WAR", desc:"Tussle Over · Fall out"},
   {kind:"MBC Drama · 2019", title:"웰컴2라이프", desc:"Live session — Written, composed & arranged"},
   {kind:"Drama OST", title:"취향저격 그녀", desc:"Crush — Sweet Love"},
@@ -316,7 +316,7 @@ const FILM = [
 /* ===== DEMO REEL ===== */
 const DEMO = { src: "audio/demo-reel.mp3", meta: "150 BPM — D minor" };
 
-const ROLE = {W:"LYR",C:"COMP",A:"ARR",V:"VOX",S:"SCORE"};
+const ROLE = {W:"LYR",C:"COMP",A:"ARR",V:"VOX"};
 const FILTERS = [["all","All"],["C","Composed"],["A","Arranged"],["W","Lyrics"],["V","Vocal dir."]];
 const LIMIT = { rel:12 };
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
