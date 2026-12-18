@@ -53,7 +53,9 @@ img{display:block;width:100%}
 .jump{display:flex;gap:28px;margin-top:40px}
 .jump button{font-size:12px;letter-spacing:.02em;text-transform:uppercase;transition:opacity .2s}
 .jump button:hover,.jump a:hover{opacity:.45}
-.jump a{margin-left:auto;font-size:12px;letter-spacing:.02em;text-transform:uppercase;transition:opacity .2s}
+.jump a{margin-left:auto}
+.prod{color:#1f45ff;font-weight:700;font-size:12px;letter-spacing:.02em;text-transform:uppercase;transition:opacity .2s}
+.prod:hover{opacity:.45}
 
 /* sections */
 .sec{padding-top:28px}
@@ -123,6 +125,7 @@ img{display:block;width:100%}
 .film li .d em{font-style:normal;text-transform:none}
 .film .pill{display:inline-block;border:1px solid var(--ink);border-radius:20px;padding:1px 8px;margin-left:6px;font-size:9.5px;font-weight:700;letter-spacing:0;vertical-align:3px}
 .reach .out{grid-column:7/13;display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.reach .col{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .reach .ig{font-weight:700;font-size:clamp(18px,1.6vw,24px);letter-spacing:-.03em;transition:opacity .2s}
 .reach .ig span{font-weight:400}
 .reach .ig:hover,.totop:hover{opacity:.45}
@@ -176,7 +179,7 @@ img{display:block;width:100%}
         <canvas id="wave" role="slider" tabindex="0" aria-label="Demo reel position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></canvas>
         <span class="time mono" id="time">00:00 / 02:43</span>
       </div>
-      <nav class="jump" aria-label="Sections"><button type="button" data-to="stage">[ Stage ]</button><button type="button" data-to="releases">[ Releases ]</button><a href="products.html">[ Products ]</a></nav>
+      <nav class="jump" aria-label="Sections"><button type="button" data-to="stage">[ Stage ]</button><button type="button" data-to="releases">[ Releases ]</button><a class="prod" href="products.html">[ Products ]</a></nav>
     </div>
   </div>
   <audio id="audio" preload="none"></audio>
@@ -199,7 +202,7 @@ img{display:block;width:100%}
   <ol id="filmlist"></ol>
 </div></section>
 
-<section class="sec reach"><div class="g"><span class="lab s" style="grid-column:1/7">[ Reach out ]</span><div class="out"><a class="ig" href="https://www.instagram.com/4824wavy/" target="_blank" rel="noopener">Instagram <span>@4824wavy</span></a><button type="button" class="totop" id="totop" aria-label="Back to top">[ Top &uarr; ]</button></div></div></section>
+<section class="sec reach"><div class="g"><span class="lab s" style="grid-column:1/7">[ Reach out ]</span><div class="out"><div class="col"><a class="ig" href="https://www.instagram.com/4824wavy/" target="_blank" rel="noopener">Instagram <span>@4824wavy</span></a><a class="prod" href="products.html">[ Products ]</a></div><button type="button" class="totop" id="totop" aria-label="Back to top">[ Top &uarr; ]</button></div></div></section>
 
 <footer class="g foot s"><span class="c1">Judavi ’26</span><span class="c3">All rights reserved</span></footer>
 
