@@ -42,6 +42,7 @@ img{display:block;width:100%}
 .top .c1{grid-column:1/4}.top .c2{grid-column:6/9}.top .c3{grid-column:10/13;text-align:right}
 .hero{padding-top:clamp(90px,17vh,170px)}
 .hero h1,.hero .tools{grid-column:7/13}
+.hero h1{text-align:right}
 .tools{margin-top:48px}
 .reel{display:flex;align-items:center;gap:18px}
 .play{font-weight:700;font-size:12px;white-space:nowrap;display:flex;align-items:center;gap:7px}
@@ -51,7 +52,8 @@ img{display:block;width:100%}
 .time{font-size:10px;white-space:nowrap}
 .jump{display:flex;gap:28px;margin-top:40px}
 .jump button{font-size:12px;letter-spacing:.02em;text-transform:uppercase;transition:opacity .2s}
-.jump button:hover{opacity:.45}
+.jump button:hover,.jump a:hover{opacity:.45}
+.jump a{margin-left:auto;font-size:12px;letter-spacing:.02em;text-transform:uppercase;transition:opacity .2s}
 
 /* sections */
 .sec{padding-top:28px}
@@ -154,6 +156,12 @@ img{display:block;width:100%}
   .foot{padding-top:130px}
 }
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{scroll-behavior:auto!important}}
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:.55s cubic-bezier(.6,0,.2,1) both pg-out}
+::view-transition-new(root){animation:.55s cubic-bezier(.6,0,.2,1) both pg-in}
+@keyframes pg-out{to{transform:translateX(-12%);opacity:0}}
+@keyframes pg-in{from{transform:translateX(12%);opacity:0}}
+@media (prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}}
 </style>
 </head>
 <body>
@@ -168,7 +176,7 @@ img{display:block;width:100%}
         <canvas id="wave" role="slider" tabindex="0" aria-label="Demo reel position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></canvas>
         <span class="time mono" id="time">00:00 / 02:43</span>
       </div>
-      <nav class="jump" aria-label="Sections"><button type="button" data-to="stage">[ Stage ]</button><button type="button" data-to="releases">[ Releases ]</button></nav>
+      <nav class="jump" aria-label="Sections"><button type="button" data-to="stage">[ Stage ]</button><button type="button" data-to="releases">[ Releases ]</button><a href="products.html">[ Products ]</a></nav>
     </div>
   </div>
   <audio id="audio" preload="none"></audio>
