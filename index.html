@@ -55,7 +55,7 @@ img{display:block;width:100%}
 
 /* sections */
 .sec{padding-top:28px}
-.sec+.sec{padding-top:180px}
+.sec+.sec{padding-top:260px}
 .lab{grid-column:1/13;margin-bottom:28px}
 
 /* stage */
@@ -81,7 +81,7 @@ img{display:block;width:100%}
 .cap .m{color:var(--mute)}
 
 /* releases — 3D layered stack */
-.deck{position:relative;height:min(78vh,760px);margin-inline:calc(-1*var(--pad));overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;outline:0}
+.deck{position:relative;height:min(70vh,680px);margin-inline:calc(-1*var(--pad));overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;outline:0}
 .deck.drag{cursor:grabbing}
 .scene{position:absolute;inset:0;perspective:2000px;perspective-origin:50% 45%}
 .rig{position:absolute;left:40%;top:60%;width:0;height:0;transform-style:preserve-3d;transform:rotateX(-16deg) rotateY(-42deg)}
@@ -94,7 +94,7 @@ img{display:block;width:100%}
 .card.on .face{box-shadow:0 0 0 1px rgba(17,17,17,.14),inset 0 0 0 1px rgba(255,255,255,.7),0 40px 60px -30px rgba(17,17,17,.45)}
 .card .new{z-index:2}
 :root{--cw:min(440px,31vw)}
-.hud{position:absolute;left:var(--pad);top:52px;z-index:5;pointer-events:none;max-width:34%}
+.hud{padding-top:18px;max-width:60%}
 .hud .n{font-size:10px}
 .hud b{display:block;font-size:clamp(22px,2.4vw,34px);font-weight:700;letter-spacing:-.03em;line-height:1;margin-top:10px}
 .hud span{display:block;font-size:12px;margin-top:6px}
@@ -120,8 +120,11 @@ img{display:block;width:100%}
 .film li .d{grid-column:2;font-size:10.5px;text-transform:uppercase}
 .film li .d em{font-style:normal;text-transform:none}
 .film .pill{display:inline-block;border:1px solid var(--ink);border-radius:20px;padding:1px 8px;margin-left:6px;font-size:9.5px;font-weight:700;letter-spacing:0;vertical-align:3px}
-.reach .big{grid-column:7/13}
-.reach .big a{display:block;transition:opacity .2s}.reach .big a:hover{opacity:.45}
+.reach .out{grid-column:7/13;display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.reach .ig{font-weight:700;font-size:clamp(18px,1.6vw,24px);letter-spacing:-.03em;transition:opacity .2s}
+.reach .ig span{font-weight:400}
+.reach .ig:hover,.totop:hover{opacity:.45}
+.totop{font-size:10px;letter-spacing:.02em;text-transform:uppercase;transition:opacity .2s}
 .foot{padding:180px 0 22px}.foot .c1{grid-column:1/7}.foot .c3{grid-column:7/13;text-align:right}
 
 /* reveal */
@@ -129,7 +132,7 @@ img{display:block;width:100%}
 .rv.in{opacity:1;transform:none}
 
 @media (max-width:1000px){
-  .hero h1,.hero .tools,.reach .big{grid-column:5/13}
+  .hero h1,.hero .tools,.reach .out{grid-column:5/13}
   .film ol{grid-template-columns:1fr 1fr}
   .pc{flex-basis:calc((100% - var(--gap))/2)}
 }
@@ -137,17 +140,17 @@ img{display:block;width:100%}
   :root{--pad:16px;--gap:12px}
   .top .c2{display:none}.top .c1{grid-column:1/7}.top .c3{grid-column:7/13}
   .hero{padding-top:22vh}
-  .hero h1,.hero .tools,.reach .big{grid-column:1/13}
+  .hero h1,.hero .tools,.reach .out{grid-column:1/13}
   :root{--cw:62vw}
   .deck{height:min(80svh,580px)}
   .rig{left:34%;top:64%}
-  .hud{max-width:none;right:var(--pad)}
+  .hud{max-width:none}
   .chips{display:none}
   .film ol{grid-template-columns:1fr}
   .big{font-size:15.5vw}
   .tools{margin-top:36px}
   .pc{flex-basis:84%}
-  .sec+.sec{padding-top:130px}
+  .sec+.sec{padding-top:180px}
   .foot{padding-top:130px}
 }
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{scroll-behavior:auto!important}}
@@ -177,9 +180,9 @@ img{display:block;width:100%}
   <div class="deck" id="deck" tabindex="0" aria-roledescription="carousel" aria-label="Releases — drag, swipe or use arrow keys">
     <div class="arrows"><button type="button" data-d="-1" aria-label="Previous release">&larr; Prev</button><button type="button" data-d="1" aria-label="Next release">Next &rarr;</button></div>
     <div class="scene"><div class="rig" id="rig"></div></div>
-    <div class="hud" aria-live="polite"><span class="n mono" id="hn"></span><b id="ht"></b><span id="ha"></span><span class="m" id="hr"></span></div>
     <div class="chips" id="chips"></div>
   </div>
+<div class="hud" aria-live="polite"><span class="n mono" id="hn"></span><b id="ht"></b><span id="ha"></span><span class="m" id="hr"></span></div>
 </section>
 
 <section class="sec" id="film"><div class="film">
@@ -188,7 +191,7 @@ img{display:block;width:100%}
   <ol id="filmlist"></ol>
 </div></section>
 
-<section class="sec reach"><div class="g"><span class="lab s" style="grid-column:1/7">[ Reach out ]</span><p class="big"><a href="https://www.instagram.com/4824wavy/" target="_blank" rel="noopener">Instagram</a><a href="https://judavi.kr/">Judavi.kr</a></p></div></section>
+<section class="sec reach"><div class="g"><span class="lab s" style="grid-column:1/7">[ Reach out ]</span><div class="out"><a class="ig" href="https://www.instagram.com/4824wavy/" target="_blank" rel="noopener">Instagram <span>@4824wavy</span></a><button type="button" class="totop" id="totop" aria-label="Back to top">[ Top &uarr; ]</button></div></div></section>
 
 <footer class="g foot s"><span class="c1">Judavi ’26</span><span class="c3">All rights reserved</span></footer>
 
@@ -360,6 +363,8 @@ function glide(y){
 }
 document.querySelector(".jump").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
   const el = document.querySelector("#"+b.dataset.to+" .lab"); glide(el.getBoundingClientRect().top + scrollY - 22); });
+
+document.getElementById("totop").addEventListener("click", () => glide(0));
 
 /* demo reel waveform */
 (function(){
