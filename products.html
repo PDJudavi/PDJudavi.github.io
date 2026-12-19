@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Products by Judavi — AHPG audio visualizer plugin, LAMINAR fluid synthesizer and an interactive web synth.">
+<meta name="description" content="Products by Judavi — TAPEWORKS tape saturator and FX plugin, AHPG audio visualizer plugin, LAMINAR fluid synthesizer and an interactive web synth.">
 <link rel="canonical" href="https://judavi.kr/products.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://judavi.kr/products.html">
 <meta property="og:title" content="JUDAVI — Products">
-<meta property="og:description" content="AHPG · FLOW · LAMINAR">
+<meta property="og:description" content="TAPEWORKS · AHPG · FLOW · LAMINAR">
 <meta property="og:image" content="https://judavi.kr/products/laminar.webp">
 <meta name="theme-color" content="#e9e9e7">
 <title>JUDAVI — Products</title>
@@ -114,7 +114,12 @@ a{color:inherit;text-decoration:none}
    big: the large name shown under the media
    media: {video, poster} or {img, alt (second image shown on tap/hover)}; tall:true for portrait media */
 const PRODUCTS = [
-  {name:"AHPG", tm:true, kind:"Audio Visualizer Plugin", big:"AHPG", isNew:true, sq:true,
+  {name:"TAPEWORKS", kind:"Saturator & FX Plugin", big:"TAPEWORKS", isNew:true,
+   media:{img:"products/tapeworks.webp", ratio:"1600/1182"},
+   tag:"An analog tape rack.",
+   desc:"Tape saturation, tape echo and tape FX in one rack — speed, bias, flutter and wear, from new tape to worn.",
+   spec:[["Modules","TB-100 Saturation · TB-200 Echo · TB-300 FX"],["FX","Double · Flange · Wobble · Lo-Fi"],["Tape","7.5 · 15 · 30 IPS"]]},
+  {name:"AHPG", tm:true, kind:"Audio Visualizer Plugin", big:"AHPG", sq:true,
    media:{video:"products/ahpg.mp4", poster:"products/ahpg.jpg", ratio:"1/1"},
    tag:"Kicks strike liquid.",
    desc:"Every kick strikes the surface. Five presets plus random, switching on every beat.",
