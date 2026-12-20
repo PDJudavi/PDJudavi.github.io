@@ -57,8 +57,7 @@ a{color:inherit;text-decoration:none}
 .row .media .hint{position:absolute;left:10px;bottom:9px;font-size:10px;letter-spacing:.02em;text-transform:uppercase;color:var(--ink);background:rgba(233,233,231,.85);padding:4px 6px 3px}
 .row .media .new{position:absolute;top:0;right:0;background:var(--blue);color:#fff;font-size:10px;font-weight:700;letter-spacing:.04em;padding:5px 7px 4px}
 .row .foot{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);margin-top:18px;align-items:start}
-.row .tag{grid-column:1/5;font-size:clamp(18px,1.6vw,24px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
-.row .desc{grid-column:5/9;font-size:12px;line-height:1.4}
+.row .desc{grid-column:1/6;font-size:12px;line-height:1.4}
 .row .spec{grid-column:9/13;font-family:var(--mono);font-size:11px;line-height:1.55;text-align:right}
 .row .spec span{display:block}
 .row .spec .m{display:inline;color:var(--mute)}
@@ -75,7 +74,7 @@ a{color:inherit;text-decoration:none}
 
 @media (max-width:1000px){
   .row .media{width:72vw}
-  .row .tag{grid-column:1/7}.row .desc{grid-column:7/13}
+  .row .desc{grid-column:1/9}
   .row .spec{grid-column:1/13;text-align:left;margin-top:16px}
   .intro p{grid-column:5/13}.intro .count{display:none}
 }
@@ -92,8 +91,7 @@ a{color:inherit;text-decoration:none}
   .row .ghost{font-size:11vw;margin-top:40px}
   .row .media,.row .media.sq{width:100%}
   .row .media.tall{width:78%;height:auto}
-  .row .tag,.row .desc,.row .spec{grid-column:1/13}
-  .row .desc{margin-top:10px}
+  .row .desc,.row .spec{grid-column:1/13}
 }
 @media (prefers-reduced-motion:reduce){.row{transform:none!important;opacity:1!important}::view-transition-old(root),::view-transition-new(root){animation:none}}
 </style>
@@ -116,23 +114,19 @@ a{color:inherit;text-decoration:none}
 const PRODUCTS = [
   {name:"TAPEWORKS", kind:"Saturator & FX Plugin", big:"TAPEWORKS", isNew:true,
    media:{img:"products/tapeworks.webp", ratio:"1600/1182"},
-   tag:"An analog tape rack.",
-   desc:"Tape saturation, tape echo and tape FX in one rack — speed, bias, flutter and wear, from new tape to worn.",
+   desc:"Tape saturation, echo and FX in one rack.",
    spec:[["Modules","TB-100 Saturation · TB-200 Echo · TB-300 FX"],["FX","Double · Flange · Wobble · Lo-Fi"],["Tape","7.5 · 15 · 30 IPS"]]},
   {name:"AHPG", tm:true, kind:"Audio Visualizer Plugin", big:"AHPG", sq:true,
    media:{video:"products/ahpg.mp4", poster:"products/ahpg.jpg", ratio:"1/1"},
-   tag:"Kicks strike liquid.",
-   desc:"Every kick strikes the surface. Five presets plus random, switching on every beat.",
+   desc:"An audio visualizer that reacts to the kick. Five presets plus random.",
    spec:[["Version","1.0.0"],["Format","VST3 · CLAP · AU · LV2"],["System","macOS · Windows"]]},
   {name:"FLOW", kind:"Interactive Web", big:"FLOW", tall:true,
    media:{video:"products/flow.mp4", poster:"products/flow.jpg"},
-   tag:"Flow becomes frequency.",
-   desc:"A web synth played by swiping — your gesture sets pitch and delay. Write a letter on it, like letter paper, and send it.",
+   desc:"A web synth played by swiping. The swipe sets pitch and delay. You can write a letter on it and send it.",
    spec:[["Input","Swipe"],["Controls","Pitch · Delay"],["Platform","Web, mobile"]]},
   {name:"LAMINAR", kind:"Fluid Synthesizer", big:"LAMINAR", sq:true,
    media:{img:"products/laminar.webp", ratio:"1/1"},
-   tag:"Play the flow.",
-   desc:"A synthesizer played with your hands, in midair. Raise your hand to raise the note, move right to stack chords, stay to hold reverb and echo.",
+   desc:"A synthesizer played with hand gestures in the air.",
    spec:[["Display","P3 LED panel, 128 × 32 px"],["Board","483 × 133 mm white PCB"],["Output","XLR × 2, 3.5 mm × 1"]]},
 ];
 /* ===== END PRODUCTS ===== */
@@ -151,7 +145,7 @@ document.getElementById("rows").innerHTML = PRODUCTS.map((p,i) => {
   <div class="stage">
     <div class="media${p.tall?" tall":""}${p.sq?" sq":""}${m.video?"":" still"}"${m.ratio?` style="aspect-ratio:${m.ratio}"`:""}>${inner}${p.isNew?'<span class="new">NEW</span>':""}</div></div>
   <div class="ghost" aria-hidden="true">${esc(p.big)}</div>
-  <div class="foot"><div class="tag">${esc(p.tag)}</div><p class="desc">${esc(p.desc)}</p><div class="spec">${p.spec.map(([k,v])=>`<span><span class="m">${esc(k)}</span> ${esc(v)}</span>`).join("")}</div></div>
+  <div class="foot"><p class="desc">${esc(p.desc)}</p><div class="spec">${p.spec.map(([k,v])=>`<span><span class="m">${esc(k)}</span> ${esc(v)}</span>`).join("")}</div></div>
 </article>`; }).join("");
 
 /* keep the big names inside the row */
